@@ -125,6 +125,10 @@ A comprehensive collection of resources for PII detection, anonymization, privac
 - Pluggable detectors (regex, GLiNER2, spaCy, Transformers, Presidio, LLM); connectors for LangChain, Pydantic AI and LlamaIndex, plus a dockerized OpenAI-compatible proxy (just change the base_url); reversible pseudonymization (GDPR) with optional AES-GCM encrypted Redis memory; MIT
 - [GitHub](https://github.com/Athroniaeth/piighost) | [Documentation](https://athroniaeth.github.io/piighost/) | [Demo](https://piighost-chat.athroniaeth.cloud/)
 
+**Opami Protect**
+- An API that finds private and sensitive data in text and hides it before an AI model reads it. The application puts the real details back in the answer.
+- [Website](https://opami.ai) | [Docs](https://console.opami.ai/docs/api)
+
 ### Privacy-Preserving ML Frameworks
 
 **PySyft**
