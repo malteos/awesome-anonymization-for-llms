@@ -125,6 +125,11 @@ A comprehensive collection of resources for PII detection, anonymization, privac
 - Pluggable detectors (regex, GLiNER2, spaCy, Transformers, Presidio, LLM); connectors for LangChain, Pydantic AI and LlamaIndex, plus a dockerized OpenAI-compatible proxy (just change the base_url); reversible pseudonymization (GDPR) with optional AES-GCM encrypted Redis memory; MIT
 - [GitHub](https://github.com/Athroniaeth/piighost) | [Documentation](https://athroniaeth.github.io/piighost/) | [Demo](https://piighost-chat.athroniaeth.cloud/)
 
+**PrivAiTe**
+- Self-hosted proxy that replaces personal data and secrets with placeholders before a request reaches the LLM provider, then restores the personal data in the reply, including inside tool-call arguments and streamed responses
+- Works with OpenAI-compatible and Anthropic clients, as a LiteLLM guardrail or an Open WebUI filter; detection presets from rules only to ONNX models, measured on public corpora in a separate benchmark repository; BSD-3-Clause
+- [GitHub](https://github.com/crp4222/PrivAiTe) | [Documentation](https://crp4222.github.io/PrivAiTe/)
+
 ### Privacy-Preserving ML Frameworks
 
 **PySyft**
