@@ -125,6 +125,11 @@ A comprehensive collection of resources for PII detection, anonymization, privac
 - Pluggable detectors (regex, GLiNER2, spaCy, Transformers, Presidio, LLM); connectors for LangChain, Pydantic AI and LlamaIndex, plus a dockerized OpenAI-compatible proxy (just change the base_url); reversible pseudonymization (GDPR) with optional AES-GCM encrypted Redis memory; MIT
 - [GitHub](https://github.com/Athroniaeth/piighost) | [Documentation](https://athroniaeth.github.io/piighost/) | [Demo](https://piighost-chat.athroniaeth.cloud/)
 
+**au-health-ndis-ai-privacy**
+- Zero-dependency MIT Node.js ES module and CLI for pre-inference Australian healthcare PII redaction (10-digit Medicare numbers with Modulus-10 checksum verification, 16-digit IHIs, and 9-digit NDIS participant numbers) before text reaches external LLMs
+- Includes deterministic Australian Privacy Act 1988 (APP 3, APP 8 cross-border, APP 1.7-1.9 ADM) and TGA SaMD boundary screening (CI exit code 2 on red-line violations), acceptable-use policy drafting, 7-control CSV register export, and a 58-policy Australian healthcare study
+- [GitHub](https://github.com/jeremy665/au-health-ndis-ai-privacy) | [Documentation](https://jeremy665.github.io/au-health-ndis-ai-privacy/) | [Interactive Benchmark](https://theaiconsultancy.com.au/ndis-healthcare-ai-privacy-benchmark-australia/)
+
 ### Privacy-Preserving ML Frameworks
 
 **PySyft**
