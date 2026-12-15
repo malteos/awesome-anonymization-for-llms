@@ -125,6 +125,11 @@ A comprehensive collection of resources for PII detection, anonymization, privac
 - Pluggable detectors (regex, GLiNER2, spaCy, Transformers, Presidio, LLM); connectors for LangChain, Pydantic AI and LlamaIndex, plus a dockerized OpenAI-compatible proxy (just change the base_url); reversible pseudonymization (GDPR) with optional AES-GCM encrypted Redis memory; MIT
 - [GitHub](https://github.com/Athroniaeth/piighost) | [Documentation](https://athroniaeth.github.io/piighost/) | [Demo](https://piighost-chat.athroniaeth.cloud/)
 
+**NanoRed Text Anonymizer**
+- Browser-only tool that replaces names, Spanish ID numbers (DNI/NIE/CIF), IBANs, phones, emails, addresses and plates with tags such as [PERSON_1] before pasting text into ChatGPT, Claude or Gemini, then restores the real data in the answer
+- Rule-based (no AI, no server); the lookup table lives only in the tab's memory. MIT
+- [GitHub](https://github.com/ZzJordan/nanored-text-anonymizer) | [Demo](https://zzjordan.github.io/nanored-text-anonymizer/)
+
 ### Privacy-Preserving ML Frameworks
 
 **PySyft**
