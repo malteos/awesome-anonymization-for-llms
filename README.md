@@ -125,6 +125,11 @@ A comprehensive collection of resources for PII detection, anonymization, privac
 - Pluggable detectors (regex, GLiNER2, spaCy, Transformers, Presidio, LLM); connectors for LangChain, Pydantic AI and LlamaIndex, plus a dockerized OpenAI-compatible proxy (just change the base_url); reversible pseudonymization (GDPR) with optional AES-GCM encrypted Redis memory; MIT
 - [GitHub](https://github.com/Athroniaeth/piighost) | [Documentation](https://athroniaeth.github.io/piighost/) | [Demo](https://piighost-chat.athroniaeth.cloud/)
 
+**PromptScrub**
+- Chrome extension that detects names, government IDs, card numbers, API keys and passwords in prompts and uploaded PDF, Word and text files before they reach ChatGPT, Claude or Gemini, replacing them with reversible placeholders such as `[NAME_1]`; real values are restored in the reply on the user's screen only
+- Runs entirely in the browser (patterns, checksums and context, no network requests); 98.4% recall at 100% precision on a held-out synthetic set; MIT
+- [GitHub](https://github.com/arpitahaque/promptscrub) | [Chrome Web Store](https://chromewebstore.google.com/detail/promptscrub-pii-redactor/lpejgabiccbnmkdbpclkaeekelamllbb)
+
 ### Privacy-Preserving ML Frameworks
 
 **PySyft**
