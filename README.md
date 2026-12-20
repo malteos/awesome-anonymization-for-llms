@@ -216,6 +216,7 @@ A comprehensive collection of resources for PII detection, anonymization, privac
 - Advanced computer vision anonymization for faces and full-body anonymization
 - Comprehensive human anonymization using multiple detection networks
 - [HuggingFace Space](https://huggingface.co/spaces/haakohu/deep_privacy2)
+- [ReMynd](https://remyndai.com) - macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 
 ## Tutorials & Implementation Guides
 
