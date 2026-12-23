@@ -125,6 +125,11 @@ A comprehensive collection of resources for PII detection, anonymization, privac
 - Pluggable detectors (regex, GLiNER2, spaCy, Transformers, Presidio, LLM); connectors for LangChain, Pydantic AI and LlamaIndex, plus a dockerized OpenAI-compatible proxy (just change the base_url); reversible pseudonymization (GDPR) with optional AES-GCM encrypted Redis memory; MIT
 - [GitHub](https://github.com/Athroniaeth/piighost) | [Documentation](https://athroniaeth.github.io/piighost/) | [Demo](https://piighost-chat.athroniaeth.cloud/)
 
+**SafePasta**
+- Replaces secrets and personal data with placeholders before text reaches an LLM, then restores the real values in the reply; runs offline with no dependencies
+- Rule-based detection with checksum validation (it does not detect names); Windows app that also covers screenshots, VS Code extension, CLI and agent skill
+- [GitHub](https://github.com/Rabah-boucenna/safepasta) | [Demo](https://rabah-boucenna.github.io/safepasta/)
+
 ### Privacy-Preserving ML Frameworks
 
 **PySyft**
