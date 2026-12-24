@@ -125,6 +125,11 @@ A comprehensive collection of resources for PII detection, anonymization, privac
 - Pluggable detectors (regex, GLiNER2, spaCy, Transformers, Presidio, LLM); connectors for LangChain, Pydantic AI and LlamaIndex, plus a dockerized OpenAI-compatible proxy (just change the base_url); reversible pseudonymization (GDPR) with optional AES-GCM encrypted Redis memory; MIT
 - [GitHub](https://github.com/Athroniaeth/piighost) | [Documentation](https://athroniaeth.github.io/piighost/) | [Demo](https://piighost-chat.athroniaeth.cloud/)
 
+**Kitman (كِتمان)**
+- Windows desktop tool that masks IPs, hostnames, domains, usernames, names and IDs before you share text with an AI tool or vendor, then restores the real values in the reply
+- Runs fully offline; supports Arabic and English, Saudi national IDs and IBANs, plus Office, PDF and screenshot input; MIT
+- [GitHub](https://github.com/0xRa2d/Kitman)
+
 ### Privacy-Preserving ML Frameworks
 
 **PySyft**
