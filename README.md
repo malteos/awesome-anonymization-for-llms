@@ -125,6 +125,11 @@ A comprehensive collection of resources for PII detection, anonymization, privac
 - Pluggable detectors (regex, GLiNER2, spaCy, Transformers, Presidio, LLM); connectors for LangChain, Pydantic AI and LlamaIndex, plus a dockerized OpenAI-compatible proxy (just change the base_url); reversible pseudonymization (GDPR) with optional AES-GCM encrypted Redis memory; MIT
 - [GitHub](https://github.com/Athroniaeth/piighost) | [Documentation](https://athroniaeth.github.io/piighost/) | [Demo](https://piighost-chat.athroniaeth.cloud/)
 
+**Sophon MCP & PDF Redaction Audit**
+- Zero-dependency, offline pre-ingestion PDF redaction and metadata leak auditor (CLI `sophon-pdf-audit`, stdio MCP server, GitHub Action with OASIS SARIF 2.1.0 output, `pre-commit` hook, and pure-Python RAG guard) that detects failed visual black-box redactions leaving live text intact, residual DocInfo/XMP metadata, unflattened `/AcroForm` fields, and incremental `%%EOF` save history before PDFs enter LLM or RAG pipelines; MIT
+- Read-only static byte and `/FlateDecode` stream auditor (does not rewrite PDFs or perform OCR on rasterized scans; pair with `qpdf`/`mat2` to remediate), backed by a 25-fixture synthetic PDF/OOXML benchmark corpus
+- [GitHub](https://github.com/Sophon-LLC/sophon-mcp) | [Documentation](https://sophon-mcp.readthedocs.io/en/latest/) | [Zero-Upload Checker](https://sophon-llc.github.io/office-pdf-local-fidelity-benchmark/)
+
 ### Privacy-Preserving ML Frameworks
 
 **PySyft**
