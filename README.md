@@ -126,7 +126,7 @@ A comprehensive collection of resources for PII detection, anonymization, privac
 - [GitHub](https://github.com/Athroniaeth/piighost) | [Documentation](https://athroniaeth.github.io/piighost/) | [Demo](https://piighost-chat.athroniaeth.cloud/)
 
 **Document Anonymizer (anonimizador-documentos)**
-- Offline Windows desktop app that pseudonymizes personal data in PDF, Word, Excel and email files before they are uploaded to ChatGPT, Claude, Gemini or Copilot, and restores the real data in the LLM's answer
+- Offline desktop app for Windows, macOS and Linux that pseudonymizes personal data in PDF, Word, Excel and email files before they are uploaded to ChatGPT, Claude, Gemini or Copilot, and restores the real data in the LLM's answer
 - Rules with checksum validation plus a local Spanish NER model (RoBERTa-BNE); publishes a precision/recall report on synthetic test documents; AGPL-3.0
 - [GitHub](https://github.com/jesusfernandezgomez/anonimizador-documentos)
 
