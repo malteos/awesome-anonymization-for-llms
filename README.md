@@ -125,6 +125,11 @@ A comprehensive collection of resources for PII detection, anonymization, privac
 - Pluggable detectors (regex, GLiNER2, spaCy, Transformers, Presidio, LLM); connectors for LangChain, Pydantic AI and LlamaIndex, plus a dockerized OpenAI-compatible proxy (just change the base_url); reversible pseudonymization (GDPR) with optional AES-GCM encrypted Redis memory; MIT
 - [GitHub](https://github.com/Athroniaeth/piighost) | [Documentation](https://athroniaeth.github.io/piighost/) | [Demo](https://piighost-chat.athroniaeth.cloud/)
 
+**Sangop**
+- Python library (alpha) that sits inside your MCP or agent tool and swaps the IDs and keys it recognises for tokens before the model sees them: Aadhaar, PAN, GSTIN, UPI IDs, Indian mobile numbers, cards, emails and common API keys
+- Runs on your own machine and makes no network calls of its own; also refuses risky SQL and can keep a local log of each guarded call; Apache-2.0
+- [GitHub](https://github.com/sangop-dev/sangop) | [PyPI](https://pypi.org/project/sangop/)
+
 ### Privacy-Preserving ML Frameworks
 
 **PySyft**
