@@ -125,6 +125,11 @@ A comprehensive collection of resources for PII detection, anonymization, privac
 - Pluggable detectors (regex, GLiNER2, spaCy, Transformers, Presidio, LLM); connectors for LangChain, Pydantic AI and LlamaIndex, plus a dockerized OpenAI-compatible proxy (just change the base_url); reversible pseudonymization (GDPR) with optional AES-GCM encrypted Redis memory; MIT
 - [GitHub](https://github.com/Athroniaeth/piighost) | [Documentation](https://athroniaeth.github.io/piighost/) | [Demo](https://piighost-chat.athroniaeth.cloud/)
 
+**Velma PII Redaction Gateway**
+- Redacts PII and PHI from live call audio and transcripts before they reach an LLM, webhook or storage
+- MIT licensed Python gateway that uses the Modulate Velma API (needs a Modulate API key)
+- [GitHub](https://github.com/modulate-ai/velma-pii-redaction-gateway)
+
 ### Privacy-Preserving ML Frameworks
 
 **PySyft**
